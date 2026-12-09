@@ -2,7 +2,6 @@ import React from 'react'
 import './banner.css'
 import ban from './img/ban.mp4'
 import ban1 from './img/bbn.gif'
-import ReactPlayer from 'react-player';
 
 function Banners() {
   return (  
