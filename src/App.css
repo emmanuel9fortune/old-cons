@@ -1,0 +1,83 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.load{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.loader_w{
+  width: 10em;
+  height: 10em;
+}
+
+.map-bg {
+  position: relative;
+  width: 100%;
+  min-height: 420px;
+
+  /* Light blue logistics gradient */
+  background: linear-gradient(
+    180deg,
+    #F8FAFF 0%,
+    #EAF2FF 100%
+  );
+
+  overflow: auto;
+}
+
+/* World map overlay */
+.map-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("/src/img/wm.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 85%;
+
+  opacity: 0.12;
+  z-index: 0;
+}
+
+/* Optional grid overlay (premium feel) */
+.map-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    linear-gradient(rgba(30,110,255,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30,110,255,0.05) 1px, transparent 1px);
+
+  background-size: 90px 90px;
+  opacity: 0.25;
+  z-index: 0;
+}
+
+/* Content above the map */
+.map-content {
+  position: relative;
+  z-index: 1;
+  padding: 80px 24px;
+}
+
+
+
+@media (max-width: 768px) {
+  .map-bg::before {
+    background-size: 130%;
+  }
+
+  .map-content {
+    padding: 48px 16px;
+  }
+}
