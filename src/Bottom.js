@@ -27,7 +27,7 @@ function Bottom() {
         headquartered in and Branches all over the world.</p>
 
         <h4>For enquiries, send mails to</h4>
-        <p>support@allendeliveryservice.org</p>
+        <p>allendeliverycourierservice@gmail.com</p>
 
         <h3>You can also contact us at</h3>
         <p>Consultant Office: 163-10 Sareung-ro, Jingeon-eup, Namyangju-si, Gyeonggi-do, South Korea</p>
