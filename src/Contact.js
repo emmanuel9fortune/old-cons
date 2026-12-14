@@ -28,7 +28,7 @@ function Contact() {
           </p>
 
           <h3>Contact info</h3>
-          <p>support@allendeliveryservice.org</p>
+          <p>allendeliverycourierservice@gmail.com</p>
           <p>  +12146398281</p>
           <p></p>
         </div>
