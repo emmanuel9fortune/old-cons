@@ -173,7 +173,7 @@ const Pdffile=()=>{
           <Text style={styles.copy}>Certified True Copy</Text>
           <Text>Allen Delivery Service</Text>
           <Text>Address : USA, CANADA, UK, ASIA & EUROPE</Text>
-          <Text>Mail : support@allendeliveryservice.org</Text>
+          <Text>Mail : allendeliverycourierservice@gmail.com</Text>
           <Text>Company Website : https://allendeliveryservice.org</Text>
           </View>
 
